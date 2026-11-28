@@ -1,30 +1,24 @@
 # Some sort of basic System maintenance for windows and linux (I use it myself)
-[![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](#)
-[![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)](#)
-[![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](#)
-[![Bash](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)](#)
 
-I made a basic python / bash script to go throughout =>
+I made a basic powershell script / bash script to go throughout =>
 - All the cache directories on windows (all that i knew and researched) and delete them all ,for some it needs to be "Run as administrator".
-- All the updates,upgrades,broken installs and caches, it needs "sudo".
+- All the updates,upgrades,broken installs and caches on linux, it needs "sudo".
 ## How to use
 
 # Windows =
 Main =>
-Step 1 : Have python on your windows.
-Step 2 : Open a powershell or cmd as administrator go to the location where you have this script saved/downloaded then just type
-``` python
-py cleaner.py
-```
+Open PowerShell as Administrator.
 
-Alternative =>
-Step 1 : Go to the location where you have this script saved/downloaded.
-Step 2 : Hold Shift then right click and choose copy as path.
-Step 3 : Open a powershell or cmd as administrator then just type 
-``` python
-exec(open(r"location").read())
+Navigate to the folder where you saved the script.
+Run:
+```powershell
+.\Cleaner.ps1
 ```
-Change/Replace "location" with/to the location you copied using Step 2.
+If PowerShell blocks script execution, you may need to allow it for the current session:
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+```
+Then run the script again.
 
 # Linux =
 Main =>
