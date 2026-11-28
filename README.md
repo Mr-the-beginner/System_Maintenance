@@ -33,11 +33,9 @@ and run it
 
 >[!TIP]
 > - It is advised to look at the script before executing it , just to know what will be deleted and/or exclude some paths that you may want to keep.
-> - For Linux, pleaseeee dont do anything while updating, the script is so fragile , that when you do anything , even moving a file it can brake everything, didnt really have the skills yet for each edge case.
-
 
 > [!CAUTION]
 > On windows =>
 > - It will delete the pre-compiled shaders, so when you enter a game you have to wait until it pre-compile shaders again.
 > - It will also log you out of steam , so dont be scared.
-> - Don't run this mid windows update, it will force the update to redownload.
+> - Don't run this mid windows update, it will delete the downloaded update and force the update to redownload.
